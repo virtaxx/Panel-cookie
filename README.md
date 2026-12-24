@@ -35,7 +35,8 @@ Please use the setup script or `makepkg` below so all required dependencies and 
 ### Option 2: Manual Package Build (Arch / Manjaro)
 If you prefer to build and install the native Arch package directly via `PKGBUILD`:
 ```bash
-git clone <YOUR_REPO_CLONE_URL>
+git clone https://github.com/virtaxx/Panel-cookie.git
+  
 cd Panel-cookie
 makepkg -si
 ```
