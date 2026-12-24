@@ -21,9 +21,9 @@ Please use the setup script or `makepkg` below so all required dependencies and 
 ## Quick Installation
 
 ### Option 1: Using the Setup Script (Recommended)
-1. Clone this repository:
+1. Clone this repository (use the HTTPS clone URL from the green **Code** button above):
    ```bash
-   git clone https://github.com
+   git clone <YOUR_REPO_CLONE_URL>
    cd Panel-cookie
    ```
 2. Make the setup script executable and run it to install all required packages and start the panel:
@@ -35,7 +35,7 @@ Please use the setup script or `makepkg` below so all required dependencies and 
 ### Option 2: Manual Package Build (Arch / Manjaro)
 If you prefer to build and install the native Arch package directly via `PKGBUILD`:
 ```bash
-git clone https://github.com
+git clone <YOUR_REPO_CLONE_URL>
 cd Panel-cookie
 makepkg -si
 ```
