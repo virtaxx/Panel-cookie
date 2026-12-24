@@ -23,7 +23,7 @@ Please use the setup script or `makepkg` below so all required dependencies and 
 ### Option 1: Using the Setup Script (Recommended)
 1. Clone this repository (use the HTTPS clone URL from the green **Code** button above):
    ```bash
-   git clone <YOUR_REPO_CLONE_URL>
+   git clone https://github.com/virtaxx/Panel-cookie.git
    cd Panel-cookie
    ```
 2. Make the setup script executable and run it to install all required packages and start the panel:
