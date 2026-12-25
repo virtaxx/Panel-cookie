@@ -9,9 +9,6 @@ A lightweight, customizable GTK3/Cairo desktop panel and widget system built for
 * **Live System Popups:** Interactive CPU & RAM monitor, Wi-Fi network switcher, volume slider, and clock/calendar.
 * **Dock & Widgets:** Pin running apps with a right-click, drag-and-drop shortcuts, and add custom Python/HTML widgets.
 
-## Requirements & Installation
-The Python code and the folder contents alone are insufficient; additional dependencies, such as the Whisker Menu, must also be installed. To install the required packages, please execute the `Install additional and required packages.sh` file via the terminal. For detailed instructions on how to perform this procedure, you may consult an artificial intelligence tool.
-
 
 # Panel Cookie
 Linux ve X11 için geliştirilmiş; hafif ve özelleştirilebilir bir GTK3/Cairo masaüstü paneli ve widget sistemi.
@@ -23,5 +20,4 @@ Linux ve X11 için geliştirilmiş; hafif ve özelleştirilebilir bir GTK3/Cairo
 * **Canlı Sistem Açılır Pencereleri (Pop-up):** Etkileşimli CPU ve RAM izleyicisi, Wi-Fi ağ değiştirici, ses seviyesi kaydırıcısı ve saat/takvim.
 * **Dock ve Widget'lar:** Çalışan uygulamaları sağ tıklayarak sabitleyin, kısayolları sürükleyip bırakın ve özel Python/HTML widget'ları ekleyin.
 
-## Gereksinimler ve Kurulum
-Python kodu ve klasör içeriği tek başına yeterli değildir; Whisker Menu gibi diğer bağımlılıkların (gereksinimlerin) da kurulması gerekmektedir. Söz konusu paketleri yüklemek için uçbirim (terminal) üzerinden `Install additional and required packages.sh` dosyasını çalıştırınız. Bu işlemin nasıl gerçekleştirileceğine dair yönergeler için bir yapay zeka aracından destek alabilirsiniz.
+
