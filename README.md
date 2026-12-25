@@ -1,6 +1,6 @@
 # Panel Cookie
 
-A lightweight, customizable GTK3/Cairo desktop panel and widget system built for X11 and XFCE.
+A lightweight, customizable GTK3/Cairo desktop panel and widget system built for Linux and X11.
 
 ## Features
 * **Ultra-Light Performance:** Uses ~75 MB RAM with near-zero idle CPU usage.
@@ -14,8 +14,7 @@ The Python code and the folder contents alone are insufficient; additional depen
 
 
 # Panel Cookie
-
-X11 ve XFCE için geliştirilmiş; hafif ve özelleştirilebilir bir GTK3/Cairo masaüstü paneli ve widget sistemi.
+Linux ve X11 için geliştirilmiş; hafif ve özelleştirilebilir bir GTK3/Cairo masaüstü paneli ve widget sistemi.
 
 ## Özellikler
 * **Ultra Hafif Performans:** Boşta neredeyse sıfır işlemci (CPU) kullanımı ile yaklaşık 75 MB RAM tüketir.
