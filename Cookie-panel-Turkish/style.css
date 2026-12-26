@@ -1,0 +1,38 @@
+:root { --icon-size: 28px; --panel-thick: 44px; --sys-icon: 22px; --clock-font: "Sans"; --clock-size: 13px; --clock-style: normal; --clock-weight: 700; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; background: #111113; overflow: hidden; user-select: none; font-family: "Sans", sans-serif; }
+.panel { width: 100%; height: 100%; background: #111113; display: flex; align-items: center; padding: 2px 6px; gap: 6px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.panel.vertical { flex-direction: column; padding: 6px 2px; border-bottom: none; border-right: 1px solid rgba(255,255,255,0.08); }
+.launcher { width: calc(var(--panel-thick) - 4px); height: calc(var(--panel-thick) - 4px); flex-shrink: 0; display: flex; align-items: center; justify-content: center; cursor: pointer; border-radius: 7px; }
+.launcher:hover { background: rgba(255,255,255,0.14); }
+.launcher svg { width: calc(var(--icon-size) + 2px); height: calc(var(--icon-size) + 2px); }
+.divider { width: 1px; height: calc(var(--panel-thick) * 0.55); background: rgba(255,255,255,0.16); flex-shrink: 0; }
+.panel.vertical .divider { width: calc(var(--panel-thick) * 0.55); height: 1px; }
+.taskbar, .widgets, .sys-tray { display: flex; align-items: center; gap: 5px; overflow: hidden; }
+.taskbar { flex: 1; }
+.panel.vertical .taskbar, .panel.vertical .widgets, .panel.vertical .sys-tray { flex-direction: column; }
+.app-btn { position: relative; width: calc(var(--icon-size) + 14px); height: calc(var(--panel-thick) - 4px); display: flex; align-items: center; justify-content: center; border-radius: 8px; cursor: pointer; flex-shrink: 0; }
+.app-btn:hover, .sys-item:hover { background: rgba(255,255,255,0.12); }
+.app-btn.active { background: rgba(255,255,255,0.16); }
+.app-btn img { width: var(--icon-size); height: var(--icon-size); object-fit: contain; pointer-events: none; margin-bottom: 5px; }
+.app-btn.no-dots img { margin: 0 !important; }
+.widget-btn { width: calc(var(--sys-icon) + 12px); }
+.widget-btn img { width: var(--sys-icon) !important; height: var(--sys-icon) !important; margin: 0 !important; }
+.dots { position: absolute; bottom: 2px; display: flex; gap: 4px; align-items: center; justify-content: center; pointer-events: none; }
+.dot { width: 5px; height: 5px; border-radius: 50%; background: #b1b2b5; }
+.app-btn.active .dot { background: #ffffff; }
+.dots.line .dot { width: 14px; height: 3px; border-radius: 2px; }
+.dots.square .dot { width: 5px; height: 5px; border-radius: 1px; }
+.dots.diamond .dot { width: 5px; height: 5px; border-radius: 0; transform: rotate(45deg); }
+.dots.none { display: none !important; }
+.panel.vertical .dots { bottom: auto; left: 2px; flex-direction: column; }
+.panel.vertical .dots.line .dot { width: 3px; height: 14px; }
+.panel.vertical .app-btn img { margin-bottom: 0; margin-left: 5px; }
+.sys-item { height: calc(var(--panel-thick) - 4px); padding: 0 8px; border-radius: 8px; display: flex; align-items: center; justify-content: center; gap: 6px; color: #f2f2f7; font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap; flex-shrink: 0; }
+.sys-item img { width: var(--sys-icon); height: var(--sys-icon); object-fit: contain; pointer-events: none; }
+.sys-item.icon-only { width: calc(var(--sys-icon) + 12px); padding: 0; }
+#btn-wifi { width: calc(var(--sys-icon) + 18px) !important; }
+#ico-wifi { width: calc(var(--sys-icon) + 6px) !important; height: calc(var(--sys-icon) + 6px) !important; object-fit: scale-down !important; aspect-ratio: 1 / 1; }
+.clock-item { font-family: var(--clock-font), sans-serif; font-size: var(--clock-size); font-style: var(--clock-style); font-weight: var(--clock-weight); letter-spacing: 0.4px; text-align: center; line-height: 1.15; }
+.panel.vertical .sys-item { padding: 4px 2px; flex-direction: column; height: auto; }
+.panel.vertical .sys-item.icon-only { width: calc(var(--panel-thick) - 4px); height: calc(var(--sys-icon) + 12px); padding: 0; }
