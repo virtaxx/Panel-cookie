@@ -15,4 +15,4 @@ X11 ve XFCE için hafif GTK3/Cairo masaüstü paneli ve dahili uygulama başlat�
 
 • Klasör: Cookie-panel-Turkish
 • Kurulum: Tek başına panel.py çalıştırmak yeterli değildir; sistem paketlerine (python-gobject, libwnck3, wmctrl, xorg-xprop, networkmanager, libpulse, papirus-icon-theme) ihtiyaç duyar.
-• Nasıl kurulur: Klasörün içindeki kur-ve-baslat.sh dosyasını çalıştırmalısınız. .sh dosyasını nasıl çalıştıracağınızı bilmiyorsanız veya Ubuntu/Debian/Fedora gibi başka bir dağıtıma uyarlamanız gerekiyorsa bunu bir yapay zekaya (AI) sorabilirsiniz.
+• Nasıl kurulur: Klasörün içindeki Install additional and required packages.sh dosyasını çalıştırmalısınız. .sh dosyasını nasıl çalıştıracağınızı bilmiyorsanız veya Ubuntu/Debian/Fedora gibi başka bir dağıtıma uyarlamanız gerekiyorsa bunu bir yapay zekaya (AI) sorabilirsiniz.
