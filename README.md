@@ -1,5 +1,3 @@
-![Uploading Cookie-Panell.png…]()
-
 Panel Cookie
 
 Lightweight GTK3/Cairo desktop panel and built-in app launcher for X11 and XFCE.
